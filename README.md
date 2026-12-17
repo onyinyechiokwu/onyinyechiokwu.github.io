@@ -2,11 +2,11 @@
 
 The personal portfolio website of **Onyinyechi Mary Okwu**, AI Automation Specialist.
 
-🌐 **Live site:** https://onyinyechiokwu22-ship-it.github.io
+🌐 **Live site:** https://onyinyechiokwu.github.io
 
 ## About this site
 
-A fast, static website built with plain HTML, CSS, and a small amount of JavaScript — no frameworks, no build step. It is hosted free with GitHub Pages: because this repository is named `onyinyechiokwu22-ship-it.github.io`, GitHub automatically publishes it as a website.
+A fast, static website built with plain HTML, CSS, and a small amount of JavaScript — no frameworks, no build step. It is hosted free with GitHub Pages: because this repository is named `onyinyechiokwu.github.io`, GitHub automatically publishes it as a website.
 
 Sections: Introduction · About · Technical Skills · Featured Projects · Work Experience · Education · Contact. Fully responsive on mobile and desktop.
 
